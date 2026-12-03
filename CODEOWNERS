@@ -4,4 +4,4 @@
 /src/backend/routers/auth.py  @MarlinAD
 
 # The frontend will need refactored soon to be more object oriented.
-/src/static/   @MarlinAD
+/src/static/   @jeffmacfie
